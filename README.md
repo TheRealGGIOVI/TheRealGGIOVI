@@ -1,86 +1,40 @@
-# Hi there, I'm Gio! 👋
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=435&lines=Web+Applications+Developer;AI+%26+Computing+Student;Passionate+about+Backend+%26+Cloud" alt="Typing SVG" />
-</div>
+# Giovanni Giove (`GGIOVI`)
 
-I'm a Web Applications Developer currently pursuing a **Bachelor’s Degree in Artificial Intelligence and Computing** at Alfonso X El Sabio Mare Nostrum University. I am passionate about backend development, cloud infrastructure, and building scalable, intelligent products. 
+**Software & AI Systems Engineer · BSc in Artificial Intelligence & Computing (UAX MareNostrum)**  
+*Based in Spain · Native Italian & Spanish · Working English · Aiming for Software & AI roles across Europe & the Nordics upon graduation*
 
----
-
-## 📌 About Me
-- 🎓 Currently studying **Artificial Intelligence and Computing** (UAX Mare Nostrum). My coursework focuses on core computer science and cutting-edge tech, including:
-  - **Machine Learning & Data Science:** Building intelligent models, data processing, and visualization.
-  - **Cloud Infrastructure & DevOps:** Deploying and managing services across Azure, AWS, and GCP.
-  - **Software & Web Engineering:** Microservices architecture, RESTful APIs, and advanced UX/UI design.
-  - **Algorithms & Data Structures:** Efficient problem solving and optimization.
-- 💻 **Backend development** enthusiast, deeply curious about **automation**, **DevOps**, and **Cloud Computing**.
-- 🔎 Constantly exploring and learning new technologies to build robust software.
-- 🎯 **Goal:** Forge a career in **Artificial Intelligence** and contribute to impactful, innovative software solutions.
+[![Portfolio](https://img.shields.io/badge/Portfolio-ggiovi--portfolio.vercel.app-F95716?style=flat-square&logo=vercel&logoColor=white)](https://ggiovi-portfolio.vercel.app)
+[![CV EN](https://img.shields.io/badge/CV_(PDF)-Download-141417?style=flat-square&logo=readthedocs&logoColor=white)](https://ggiovi-portfolio.vercel.app/Giovanni_Giove_CV_EN.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-giovanni--giove--meschian-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giovanni-giove-meschian)
+[![itch.io](https://img.shields.io/badge/itch.io-therealggiovi-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://therealggiovi.itch.io)
+[![Email](https://img.shields.io/badge/Email-giovannigm04%40gmail.com-3F3F46?style=flat-square&logo=gmail&logoColor=white)](mailto:giovannigm04@gmail.com)
 
 ---
 
-## 🛠️ Tech Stack & Skills
+### Featured Live Systems
 
-### 👩‍💻 Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-</p>
-
-### 🌐 Frameworks & Libraries
-<p>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-</p>
-
-### ☁️ Cloud, DevOps & Tools
-<p>
-  <img src="https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</p>
-
-### 🗄️ Databases
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
-</p>
+| Project | Stack | Engineering Highlights & Benchmarks | Live / Code |
+| :--- | :--- | :--- | :--- |
+| **NORDGRID AI** | `Python` `PyTorch` `LightGBM` `FastAPI` `Docker` `React` | Day-ahead Norwegian NO1 (Oslo) grid forecasting over **17,544h** ERA5 data. **PyTorch TemporalNet (`106.16 MW` MAE, `0.9538` R², `93.1%` Split Conformal Cov@90%)**, anti-leakage pipeline, Z/EWMA fault detection (`95.8%` recall), PSI drift monitor & `7/7 pytest`. | [Live Workstation](https://nordgrid-ai.vercel.app) · [Repo](https://github.com/TheRealGGIOVI/NORDGRID-AI) |
+| **NEON PROTOCOL** | `C#` `Unity 6` `GOAP` `A*` `NavMesh` `HLSL` `WebGL` | 5-sector + Procedural Endless cyberpunk stealth sandbox. Pure C# GOAP planner decoupled from `MonoBehaviour` achieving **0.04–0.13 ms** average A* planning across **50 concurrent agents**, live A* graph visualizer, Sandbox Lab & `14/14 NUnit`. | [Play Live](https://therealggiovi.itch.io/neon-protocol) · [Repo](https://github.com/TheRealGGIOVI/unity-goap-ai-sandbox) |
+| **AETHERFORGE** | `TypeScript` `Vite` `Canvas` `WFC` `MAP-Elites` `Vitest` | Zero-dependency procedural dungeon lab uniting Shannon-Entropy **Wave Function Collapse** (AC-3 bitmask) with 2-stage A* reachability proofs (**99–100% solvable**), **10×10 MAP-Elites** Quality-Diversity archive, playable Endless Descent & `11/11 Vitest`. | [Play Live](https://therealggiovi.itch.io/aetherforge) · [Repo](https://github.com/TheRealGGIOVI/pcg-wfc-map-elites-dungeon) |
+| **Navicom** | `C#` `.NET 8` `ASP.NET Core` `PostgreSQL` `Stripe` `React` | Full-stack refurbished hardware e-commerce platform (DAW Capstone / TFG). REST API with JWT auth, Entity Framework, transactional stock control, Stripe checkout & role-based admin panel (AWS EC2 → Vercel). | [Live Site](https://navicom-tfg.vercel.app) · [Repo](https://github.com/TheRealGGIOVI/navicom) |
 
 ---
 
-## 🌟 Featured Project
-### 🔹 [Navicom](https://github.com/TheRealGGIOVI/Navicom)  
-An e-commerce platform for refurbished IT products, developed as my **Technical College Final Degree Project**.  
-Navicom provides a complete online shopping experience with features like a persistent shopping cart, integrated payment gateway, and a comprehensive admin panel for managing products and users.
-- **Backend:** C#, ASP.NET Core, Entity Framework, PostgreSQL
-- **Frontend:** React, HTML, CSS
-- **Infrastructure:** AWS (EC2, Nginx, CertBot), RESTful API, JWT Authentication
-- **Key Features:** Stripe integration for payments, automated email notifications, scalable microservices architecture.
+### Core Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` · `C#` · `TypeScript` · `JavaScript` · `Java` · `SQL` · `HLSL` |
+| **ML, AI & Algorithms** | `PyTorch` · `LightGBM` · `scikit-learn` · `Split Conformal` · `GOAP` · `A* Search` · `Wave Function Collapse` · `MAP-Elites` · `Unity 6` |
+| **Backend & Web** | `FastAPI` · `ASP.NET Core (.NET 8)` · `Node.js` · `Entity Framework` · `React` · `Vite` · `Tailwind CSS` · `WebSockets` · `REST / JWT` |
+| **Cloud, Data & QA** | `PostgreSQL` · `Docker` · `Linux` · `Nginx` · `AWS EC2` · `Vercel` · `GitHub Actions CI` · `pytest` · `NUnit` · `Vitest` |
 
 ---
 
-## 📈 GitHub Stats
-<div align="center">
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=TheRealGGIOVI&show_icons=true&theme=tokyonight&hide_border=true" width="400" alt="Gio's GitHub Stats" />
-    &nbsp;&nbsp;
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=TheRealGGIOVI&layout=compact&theme=tokyonight&hide_border=true" width="306" alt="Gio's Top Languages" />
-  </p>
-  
-  <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=TheRealGGIOVI&theme=tokyonight&hide_border=true" alt="Gio's GitHub Streak" />
-  </p>
-</div>
+### How I Build
 
-<br/>
-<div align="center">
-  <i>"Learning something new every day while building meaningful software."</i> ✨
-</div>
+- **Empirical verification over guesswork:** `32/32` automated tests across Python, C#, and TypeScript, strict anti-data-leakage checks, and exportable `CSV/JSON` benchmarks.
+- **Zero-friction live demos:** every flagship project runs directly in the browser so reviewers and engineers can test real behavior in one click.
+- **AI-first workflow, human-reviewed engineering:** I use modern AI tools to iterate quickly while reviewing and curating every architectural boundary, test, and metric.
